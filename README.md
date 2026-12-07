@@ -86,3 +86,7 @@ The encoder is `sentence-transformers/all-MiniLM-L6-v2`, file `onnx/model.onnx` 
 
 - Figures are byte-for-byte copies of the original PNG charts (`figures/PNG_SOURCES.sha256`).
 - This write-up says "learning", not "training". Times are America/New_York.
+
+## Related repositories (archived)
+
+- [analogous-0](https://github.com/HeywoodGeblomi/analogous-0): Analogous-0: analogy and figurative-language layer on the Nym-0 Search Gate, plus a geometry probe of its sentence model. Archived (read-only); folded here.
