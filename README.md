@@ -1,6 +1,6 @@
 # Nym-0 Search Gate
 
-Author: Heywood Geblomi (Walter Howard)
+Author: Heywood Geblomi
 
 <p align="center"><img src="figures/v1_6_onepager.png" width="820" alt="Nym-0 Search Gate v1.6 one-pager"></p>
 <p align="center"><img src="figures/v1_6_comparison.png" width="820" alt="v1.4, v1.5 and v1.6 on the same blind set"></p>
