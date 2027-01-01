@@ -32,3 +32,8 @@ jobs:
 
       - name: Check the preregistration hash file (read only)
         run: cd v1_6 && sha256sum -c PREREG.sha256
+
+      - name: Check release assets and their checksums
+        run: |
+          sha256sum -c RELEASE_SHA256SUMS
+          python3 -m json.tool .zenodo.json > /dev/null

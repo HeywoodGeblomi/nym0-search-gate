@@ -87,6 +87,16 @@ The encoder is `sentence-transformers/all-MiniLM-L6-v2`, file `onnx/model.onnx` 
 - Figures are byte-for-byte copies of the original PNG charts (`figures/PNG_SOURCES.sha256`).
 - This write-up says "learning", not "training". Times are America/New_York.
 
+## Release v0.1.0
+
+First tagged release of this repository, packaging the frozen **gate v1.6** (no change to the gate or its results). CDPS one-pager: [PDF](nym0-search-gate-one-pager-v0.1.0.pdf) | [300 DPI PNG](nym0-search-gate-one-pager-v0.1.0.png). Rebuild both with `python3 make_onepager.py` (needs ReportLab and poppler-utils).
+
+<p align="center"><img src="nym0-search-gate-one-pager-v0.1.0.png" width="820" alt="CDPS one-pager: 7 of 8 bars, still a MISS"></p>
+
 ## Related repositories (archived)
 
 - [analogous-0](https://github.com/HeywoodGeblomi/analogous-0): Analogous-0: analogy and figurative-language layer on the Nym-0 Search Gate, plus a geometry probe of its sentence model. Archived (read-only); folded here.
+
+## License
+
+The author's code is released under the [MIT License](LICENSE), copyright Heywood Geblomi. Third-party content keeps its original terms: Wikipedia, Wikibooks and Wikivoyage text is CC BY-SA (see the test set manifests), and the all-MiniLM-L6-v2 encoder is Apache-2.0.

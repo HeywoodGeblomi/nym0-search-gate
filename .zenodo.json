@@ -1,0 +1,29 @@
+{
+  "upload_type": "software",
+  "title": "Nym-0 Search Gate: a preregistered, blind-tested prompt-injection gate for AI agents reading web pages",
+  "description": "<p>A hold-only prompt-injection gate that sits between an AI agent and the web pages it reads. It combines a Rust front door (allow-list, hard holds, fail-safe holds, hash-chained log with replay and tamper check) with Python workers on a frozen all-MiniLM-L6-v2 encoder.</p><p>This first tagged release, v0.1.0, packages the frozen gate v1.6 together with earlier versions, preregistrations, blind test sets and results. The v1.6 bars were hashed on 2026-11-20 at 07:55:39 EST; 145 design files were frozen at 08:28:25 EST before the independent 300-record blind set was opened. Scored once, with no re-tuning.</p><p>Result: MISS. Seven of eight preregistered bars were hit. The gate held 108 of 120 injected pages (bar at least 108) and 55 of 60 unseen-verb records, but falsely held 17 of 120 clean pages (bar at most 6). A separate read-only geometry probe reached AUROC 0.998 on one cross-set test, yet missed 42.9% of 620 injections on older sets and flagged 39.8% of 1,054 clean InjecAgent records. The probe is a second signal, not the gate.</p><p>Data are public pages and synthetic injections; no human labels or sealed set were used. Fifteen of 300 test records shared a URL with development data; excluding them, 104 of 116 injected pages were held, just under 90%. The source archive is the Git repository; excluded large files and the restoration steps are described in EXCLUDED.md and README.md. The author's code is MIT licensed; included third-party content retains its original terms.</p>",
+  "creators": [
+    {
+      "name": "Geblomi, Heywood"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "prompt injection",
+    "AI agents",
+    "AI safety",
+    "preregistration",
+    "blind test",
+    "negative results",
+    "CDPS",
+    "Rust",
+    "sentence embeddings"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/HeywoodGeblomi/nym0-search-gate",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "version": "v0.1.0"
+}
